@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;Courier.java&apos; to &apos;IOCProj13-Stero @Annotation/src/main/java/com.nt.beans&apos;&#x0D;&#x0A;- Original project: &apos;IOCProj09-FactoryPattern&apos;&#x0D;&#x0A;- Destination element: &apos;IOCProj13-Stero @Annotation/src/main/java/com.nt.beans&apos;&#x0D;&#x0A;- Original element: &apos;com.nt.comps.Courier.java&apos;" description="Copy compilation unit" destination="=IOCProj13-Stero \@Annotation/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.nt.beans" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.nt.comps{Courier.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1668231337033" units="1" version="1.0"/>
+</session>

@@ -1,0 +1,40 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans-2.5.xsd">
+     
+     <bean id="answer1" class="com.st.config.Answer">
+     <constructor-arg value="1"/>
+     <constructor-arg value="Java is programming languase"/>
+     <constructor-arg value="13/03/2000"/>
+     </bean>
+     <bean id="answer2" class="com.st.config.Answer">
+     <constructor-arg value="2"/>
+     <constructor-arg value="Java isa OOP princple"/>
+     <constructor-arg value="23/02/2013"/>
+     </bean>
+     <bean id="user1" class="com.st.config.User">
+     <constructor-arg value="101"/>
+     <constructor-arg value="Sonu Kumar"/>
+     <constructor-arg value="sonu123@gmail.com"/>
+     </bean>
+     <bean id="user2" class="com.st.config.User">
+     <constructor-arg value="102"/>
+     <constructor-arg value="Anup Kumar"/>
+     <constructor-arg value="anup12@gmail.com"/>
+     </bean>
+     <bean id="q" class="com.st.config.Question">
+     <constructor-arg value="1"/>
+     <constructor-arg value="What is Java?"/>
+     <constructor-arg>
+        <map>
+         <entry key-ref="answer1"  value-ref="user1"/>
+         <entry key-ref="answer2"  value-ref="user2"/>
+        </map>
+     </constructor-arg>
+    </bean> 
+</beans>
+
+
+
+

@@ -1,0 +1,14 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans-2.5.xsd">
+   
+    <!-- cfg dependent class -->
+    <bean id="dtdc" class="com.nt.comps.DTDC"/>
+    <bean id="bDart" class="con.nt.comps.BlueDart"/>
+    
+  <!-- cfg Target Class -->
+    <bean id="fpkt" class="com.nt.factory.FlipKart">  
+    <property name="Courier" ref="dtdc"/>
+   </bean>
+</beans>

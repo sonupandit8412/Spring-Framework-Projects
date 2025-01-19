@@ -1,0 +1,21 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans-2.5.xsd">
+     
+    <bean id="q" class="com.st.config.Question">
+    <constructor-arg value="11"/>
+    <constructor-arg value="What is Java?"/>
+    <constructor-arg>
+       <map>
+         <entry key="Java is programming languuase" value="Sonu Kumar"/>
+         <entry key="Java is OOP languase" value="Johan Samith"/>
+         <entry key="Java is an Island" value="Raj Kumar"/>
+       </map>
+    </constructor-arg>
+    </bean>
+</beans>
+
+
+
+

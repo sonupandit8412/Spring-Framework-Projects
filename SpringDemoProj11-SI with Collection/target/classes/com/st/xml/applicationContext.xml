@@ -1,0 +1,18 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans-2.5.xsd">
+
+ 	<bean id="qu" class="com.st.config.Question">
+ 	<property name="id" value="1"/>
+ 	<property name="question" value="What is Sprint?"/>
+ 	<property name="answers">
+ 	<list>
+ 	  <value>Spring is a Light weight.</value>
+ 	  <value>Spring used to develop javaEE Application.</value>
+ 	  <value>Spring is loosely coupled</value>
+ 	  <value>Spring is a frame Work </value>
+ 	</list>
+ 	</property>
+ 	</bean>
+</beans>

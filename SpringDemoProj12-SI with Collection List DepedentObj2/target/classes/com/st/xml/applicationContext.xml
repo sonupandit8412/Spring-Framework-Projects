@@ -1,0 +1,33 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans-2.5.xsd">
+     
+     <bean id="a1" class="com.st.config.Answer">
+     <property name="id" value="1"/>
+     <property name="ans" value="HTML is hyper text markup languase"/>
+     <property name="by" value="Sonu Kumar"/>
+     </bean>
+     <bean id="a2" class="com.st.config.Answer">
+     <property name="id" value="2"/>
+     <property name="ans" value="HTML is collection of tag and attribute"/>
+     <property name="by" value="Nehal Kumar"/>
+     </bean>
+     <bean id="a3" class="com.st.config.Answer">
+     <property name="id" value="3"/>
+     <property name="ans" value="HTML used to design webpage"/>
+     <property name="by" value="Anup Kumar"/>
+     </bean>
+     
+     <bean id="qu" class="com.st.config.Question">
+     <property name="id" value="025"/>
+     <property name="question" value="What is HTML?"/>
+     <property name="answers" >
+       <list >
+         <ref bean="a1"/>
+         <ref bean="a2"/>
+         <ref bean="a3"/>
+       </list>
+     </property>
+     </bean>
+</beans>

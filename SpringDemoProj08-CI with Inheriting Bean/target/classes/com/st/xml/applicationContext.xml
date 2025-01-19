@@ -1,0 +1,19 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans-2.5.xsd">
+    
+<bean id="address1" class="com.st.config.Addres">  
+<constructor-arg value="Maharajganj"></constructor-arg>  
+<constructor-arg value="Siwan"></constructor-arg>  
+<constructor-arg value="Bihar"></constructor-arg>  
+<constructor-arg value="India"></constructor-arg>  
+</bean>  
+<bean id="e1" class="com.st.config.Employee">  
+<constructor-arg value="101"></constructor-arg>  
+<constructor-arg  value="Sonu Kumar"></constructor-arg>  
+<constructor-arg ref="address1"></constructor-arg>  
+</bean>
+</beans>
+
+

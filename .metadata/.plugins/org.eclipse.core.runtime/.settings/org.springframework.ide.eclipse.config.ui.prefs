@@ -1,0 +1,4 @@
+//com.springsource.config.ui.prefs.activePageIndex\:/IOCProj13-Stero\ @Annotation/src/main/java/com/nt/cfgs/applicationContext.xml=<?xml version\="1.0" encoding\="UTF-8"?>\r\n<activePage index\="0"/>
+//com.springsource.config.ui.prefs.activePageIndex\:/IOCProj14-@Component@Value@PropertySource/src/main/java/com/nt/xml/applicationContext.xml=<?xml version\="1.0" encoding\="UTF-8"?>\r\n<activePage index\="0"/>
+//com.springsource.config.ui.prefs.activePageIndex\:/IOCProj16-I18(Internationilization)/src/main/java/com/nt/config/applicationContext.xml=<?xml version\="1.0" encoding\="UTF-8"?>\r\n<activePage index\="0"/>
+eclipse.preferences.version=1

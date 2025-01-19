@@ -1,0 +1,20 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans-2.5.xsd">
+    
+   <bean id="ad" class="com.st.config.Addres">
+   <property name="addresLine1" value="Patedhi"/>
+   <property name="city" value="Siwam"/>
+   <property name="state" value="Bihar"/>
+   <property name="country" value="Bharat"/>
+   </bean>
+   
+   <bean id="em" class="com.st.config.Employee">
+   <property name="id" value="11"/>
+   <property name="name" value="Sonu Kumar Pandit"/>
+   <property name="addres" ref="ad"/>
+   </bean>
+</beans>
+
+

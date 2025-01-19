@@ -1,0 +1,17 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans-2.5.xsd">
+
+ 	<bean id="q" class="com.st.config.Question">
+ 	<constructor-arg value="111"/>
+ 	<constructor-arg value="What is java?"/>
+ 	<constructor-arg>
+ 	   <list>
+ 	      <value>Java is programming language.</value>
+ 	      <value>Java is platform</value>
+ 	      <value>Java is an Island of Indonesia</value>
+ 	   </list>
+ 	</constructor-arg>
+   </bean> 
+</beans>

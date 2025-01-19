@@ -1,0 +1,53 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans-2.5.xsd">
+     
+     <bean id="ans1" class="com.st.config.Answer">
+     <constructor-arg value="1"/>
+     <constructor-arg value="Java is a programming languase"/>
+     <constructor-arg value="john"/>
+     </bean>
+     
+     <bean id="ans2" class="com.st.config.Answer">
+ 	 <constructor-arg value="2"/>
+ 	 <constructor-arg value="Java is a plateform"/>
+ 	 <constructor-arg value="Sonu"/>
+ 	 </bean>
+ 	 
+ 	  <bean id="ans3" class="com.st.config.Answer">
+     <constructor-arg value="3"/>
+     <constructor-arg value="Java is a  OOP Principle"/>
+     <constructor-arg value="Mr.Dik"/>
+     </bean>
+     
+      <bean id="ans4" class="com.st.config.Answer">
+     <constructor-arg value="4"/>
+     <constructor-arg value="Java is a Maltithreading"/>
+     <constructor-arg value="Nehal"/>
+     </bean>
+     
+      <bean id="ans5" class="com.st.config.Answer">
+     <constructor-arg value="5"/>
+     <constructor-arg value="Java is a plareforn Indepedent"/>
+     <constructor-arg value="Anup"/>
+     </bean>
+ 	 
+ 	 <bean id="q" class="com.st.config.Question">
+ 	 <constructor-arg value="111"/>
+ 	 <constructor-arg value="What is java?"/>
+ 	 <constructor-arg>
+ 	    <list>
+ 	       <ref bean="ans1"/>
+ 	       <ref bean="ans2"/>
+ 	       <ref bean="ans3"/>
+ 	       <ref bean="ans4"/>
+ 	       <ref bean="ans5"/>
+ 	    </list>
+ 	 </constructor-arg> 	
+ 	</bean>  
+</beans>
+
+
+
+
